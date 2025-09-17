@@ -1,0 +1,279 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f9f9f9;
+  color: #333;
+}
+
+header {
+  background: #6a0dad;
+  color: #fff;
+  padding: 10px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.logo-img {
+  height: 50px;
+}
+.logo-text {
+  margin: 0;
+}
+
+.navbar a {
+  color: #fff;
+  text-decoration: none;
+  margin: 0 10px;
+  cursor: pointer;
+}
+.navbar a.active {
+  text-decoration: underline;
+}
+
+section {
+  padding: 20px;
+  display: none;
+}
+section.active {
+  display: block;
+}
+
+/* Carrusel */
+.carousel {
+  max-width: 800px;
+  margin: 20px auto;
+  position: relative;
+}
+.carousel img {
+  width: 100%;
+  border-radius: 10px;
+}
+.slides {
+  display: none;
+}
+.fade {
+  animation: fade 1.5s;
+}
+@keyframes fade {
+  from {opacity: .4} 
+  to {opacity: 1}
+}
+
+/* Catálogo */
+.catalogo {
+  display: grid;
+  grid-template-columns: repeat(auto-fill,minmax(220px,1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+.catalog-card {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 0 5px rgba(0,0,0,0.1);
+  text-align: center;
+  padding: 15px;
+}
+.catalog-card img {
+  max-width: 100%;
+  border-radius: 8px;
+}
+
+button {
+  background: #6a0dad;
+  color: #fff;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+button:hover {
+  background: #8b2dd1;
+}
+
+/* Carrito */
+#listaCarrito li {
+  display: flex;
+  justify-content: space-between;
+  margin: 5px 0;
+}
+
+/* Tabla de tareas */
+.tabla-tareas {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+.tabla-tareas th, .tabla-tareas td {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: left;
+}
+.tabla-tareas th {
+  background: #6a0dad;
+  color: #fff;
+}
+
+/* Menú hamburguesa */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+}
+.hamburger div {
+  width: 25px;
+  height: 3px;
+  background: #fff;
+  margin: 4px 0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .navbar {
+    display: none;
+    flex-direction: column;
+    background: #6a0dad;
+  }
+  .navbar.show {
+    display: flex;
+  }
+  .hamburger {
+    display: flex;
+  }
+}
+
+footer {
+  background: #6a0dad;
+  color: #fff;
+  text-align: center;
+  padding: 15px;
+}
+
+/* === Estilos generales === */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f5f5f5;
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+section {
+  padding: 40px 20px;
+  margin-bottom: 30px;
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+h2 {
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 25px;
+  color: #2c3e50;
+}
+
+/* === Buscador === */
+.buscador-seccion {
+  display: block;
+  width: 80%;
+  max-width: 400px;
+  margin: 0 auto 30px auto;
+  padding: 12px 15px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  box-shadow: inset 0 1px 2px rgba(0,0,0,0.1);
+}
+
+/* === Catálogo grid === */
+.catalogo {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+  padding: 0 10px;
+}
+
+/* === Tarjetas === */
+.catalog-card {
+  background-color: #fafafa;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.catalog-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.catalog-card img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+.catalog-card h3 {
+  font-size: 20px;
+  margin: 10px 0;
+  color: #34495e;
+}
+
+.catalog-card p {
+  font-size: 15px;
+  line-height: 1.4;
+}
+
+/* === Precio === */
+.precio {
+  font-size: 16px;
+  margin: 10px 0;
+}
+
+.precio del {
+  color: #b0b0b0;
+  margin-right: 8px;
+}
+
+.precio strong {
+  color: #e74c3c;
+  font-size: 18px;
+}
+
+/* === Botón Agregar === */
+.btn-agregar {
+  margin-top: 10px;
+  background-color: #27ae60;
+  color: #fff;
+  border: none;
+  padding: 10px 18px;
+  font-size: 15px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.btn-agregar:hover {
+  background-color: #219150;
+}
+
+/* === Consejos: tarjetas sin imagen === */
+#consejos .catalog-card {
+  background-color: #eef5f0;
+  border-left: 6px solid #27ae60;
+}
+
+#consejos .catalog-card h3 {
+  color: #2c7a4b;
+}
+
+#consejos .catalog-card p {
+  color: #444;
+}

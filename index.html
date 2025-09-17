@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tienda Virtual de Productos del Hogar</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- HEADER -->
+  <header class="header">
+    <div class="logo-container">
+      <!-- Cambia src por la ruta de tu logo -->
+      <img src="https://via.placeholder.com/120x50?text=LOGO" alt="Logo HomeMarket" class="logo-img">
+      <h1 class="logo-text">HomeMarket</h1>
+    </div>
+
+    <nav class="navbar">
+      <a data-section="inicio" class="active">Inicio</a>
+      <a data-section="productos">Productos</a>
+      <a data-section="carrito">Carrito</a>
+      <a data-section="tareas">Tareas</a>
+      <a data-section="suscripcion">Suscripción</a>
+      <a data-section="contacto">Contacto</a>
+    </div>
+
+    <!-- Barra de navegación con submenú -->
+      <a data-section="inicio" class="active">Inicio</a>
+      <div class="submenu">
+        <a class="submenu-btn">Servicios ▾</a>
+        <div class="submenu-content">
+          <a data-section="servicios">Todos</a>
+      <a data-section="Promociones">Promociones</a>
+      <a data-section="Consejos">Consejos</a>
+          
+        </div>
+      
+    </nav>
+
+    <div class="hamburger" id="hamburger">
+      <div></div><div></div><div></div>
+    </div>
+  </header>
+
+  <!-- CONTENIDO -->
+  <main>
+    <!-- INICIO -->
+    <section id="inicio" class="active">
+      <h2>Bienvenido a HomeMarket</h2>
+      <p>Encuentra todo para tu hogar en un solo lugar: cocina, limpieza, decoración y más.</p>
+
+      <!-- Carrusel automático -->
+      <div class="carousel">
+        <div class="slides fade">
+          <img src="https://via.placeholder.com/800x300?text=Ofertas+en+Cocina" alt="Ofertas en Cocina" loading="lazy">
+        </div>
+        <div class="slides fade">
+          <img src="https://via.placeholder.com/800x300?text=Decoración+de+Temporada" alt="Decoración de Temporada" loading="lazy">
+        </div>
+        <div class="slides fade">
+          <img src="https://via.placeholder.com/800x300?text=Electrodomésticos+en+Descuento" alt="Electrodomésticos en Descuento" loading="lazy">
+        </div>
+      </div>
+      <h2>Los productos que podras encontrar</h2>
+    </div>
+  </div>
+    <div class="grid">
+      <div class="gallery-card"><img src="https://via.placeholder.com/300x200?text=Perro+1"></div>
+      <div class="gallery-card"><img src="https://via.placeholder.com/300x200?text=Gato+1"></div>
+      <div class="gallery-card"><img src="https://via.placeholder.com/300x200?text=Perro+2"></div>
+      <div class="gallery-card"><img src="https://via.placeholder.com/300x200?text=Gato+2"></div>
+      <div class="gallery-card"><img src="https://via.placeholder.com/300x200?text=Gato+2"></div>
+      <div class="gallery-card"><img src="https://via.placeholder.com/300x200?text=Gato+2"></div>
+      <div class="gallery-card"><img src="https://via.placeholder.com/300x200?text=Perro+1"></div>
+      <div class="gallery-card"><img src="https://via.placeholder.com/300x200?text=Gato+1"></div>
+      <div class="gallery-card"><img src="https://via.placeholder.com/300x200?text=Perro+2"></div>
+      <div class="gallery-card"><img src="https://via.placeholder.com/300x200?text=Gato+2"></div>
+    </div>
+    </section>
+
+    <!-- PRODUCTOS -->
+    <section id="productos">
+      <h2>Nuestros Productos</h2>
+      <input type="text" id="filtroProductos" placeholder="Buscar por nombre o precio...">
+
+      <div class="catalogo">
+        <div class="catalog-card">
+          <img src="https://via.placeholder.com/300x200?text=Juego+de+Sartenes" alt="Juego de sartenes" loading="lazy">
+          <h3>Juego de Sartenes</h3>
+          <p>$25.00</p>
+          <button class="btn-agregar" data-nombre="Juego de Sartenes" data-precio="25.00">Agregar al carrito</button>
+        </div>
+
+        <div class="catalog-card">
+          <img src="https://via.placeholder.com/300x200?text=Aspiradora" alt="Aspiradora" loading="lazy">
+          <h3>Aspiradora Compacta</h3>
+          <p>$80.00</p>
+          <button class="btn-agregar" data-nombre="Aspiradora Compacta" data-precio="80.00">Agregar al carrito</button>
+        </div>
+
+        <div class="catalog-card">
+          <img src="https://via.placeholder.com/300x200?text=Set+Decoracion" alt="Set Decoración" loading="lazy">
+          <h3>Set Decoración Sala</h3>
+          <p>$40.00</p>
+          <button class="btn-agregar" data-nombre="Set Decoración Sala" data-precio="40.00">Agregar al carrito</button>
+        </div>
+
+        <div class="catalog-card">
+          <img src="https://via.placeholder.com/300x200?text=Kit+Limpieza" alt="Kit Limpieza" loading="lazy">
+          <h3>Kit de Limpieza</h3>
+          <p>$18.50</p>
+          <button class="btn-agregar" data-nombre="Kit de Limpieza" data-precio="18.50">Agregar al carrito</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- CARRITO -->
+    <section id="carrito">
+      <h2>Carrito de Compras</h2>
+      <ul id="listaCarrito"></ul>
+      <p>Total: $<span id="totalCarrito">0.00</span></p>
+      <button id="vaciarCarrito">Vaciar Carrito</button>
+    </section>
+
+    <!-- TABLA DE ASIGNACIÓN DE TAREAS -->
+    <section id="tareas">
+      <h2>Asignación de Tareas</h2>
+      <table>
+          <thead>
+              <tr>
+                  <th>Tarea</th>
+                  <th>Responsable</th>
+                  <th>Fecha Límite</th>
+                  <th>Estado</th>
+              </tr>
+          </thead>
+          <tbody>
+              <tr><td>Diseño del logo</td><td>Gabriel</td><td>10/09/2025</td><td>Pendiente</td></tr>
+              <tr><td>Paleta de colores</td><td>Gabriel</td><td>11/09/2025</td><td>Pendiente</td></tr>
+              <tr><td>HTML base</td><td>Christopher</td><td>12/09/2025</td><td>En Proceso</td></tr>
+              <tr><td>Integración de iconos</td><td>Victor</td><td>13/09/2025</td><td>Pendiente</td></tr>
+              <tr><td>Formulario JS</td><td>Christopher</td><td>14/09/2025</td><td>Pendiente</td></tr>
+              <tr><td>Optimización móvil</td><td>Equipo</td><td>15/09/2025</td><td>Pendiente</td></tr>
+              <tr><td>Creacion barra de busqueda</td><td>Christopher</td><td>15/09/2025</td><td>Pendiente</td></tr>
+          </tbody>
+      </table>
+    </section>
+    <!-- SUSCRIPCIÓN -->
+    <section id="suscripcion">
+      <h2>Suscríbete a nuestras novedades</h2>
+      <form id="formSuscripcion">
+        <input type="email" id="correoSuscripcion" placeholder="Ingresa tu correo" required>
+        <button type="submit">Suscribirme</button>
+      </form>
+      <p id="msgSuscripcion"></p>
+    </section>
+
+    <!-- CONTACTO -->
+  <section id="contacto">
+    <div class="contact-card">
+        <h2>Contacto:</h2>
+        <p><i class="fa-solid fa-map-location-dot"></i> San Salvador, El Salvador</p>
+        <p><i class="fa-solid fa-phone"></i> +503 2222-3333</p>
+        <p><i class="fa-solid fa-envelope"></i> contacto@HomeMarket.com</p>
+    </div>
+    <iframe src="https://maps.google.com/maps?q=San%20Salvador&t=&z=13&ie=UTF8&iwloc=&output=embed"
+      width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+  </section>
+
+  <section id="promociones">
+    <h2>Promociones Especiales</h2>
+    <input type="text" class="buscador-seccion" placeholder="Buscar en promociones...">
+  
+    <div class="catalogo">
+      <div class="catalog-card">
+        <img src="https://via.placeholder.com/300x200?text=Combo+Cocina" alt="Combo Cocina">
+        <h3>Combo Cocina Familiar</h3>
+        <p>Incluye 3 sartenes antiadherentes + utensilios de regalo.</p>
+        <p class="precio"><del>$60.00</del> <strong>$39.99</strong></p>
+        <button class="btn-agregar" data-nombre="Combo Cocina Familiar" data-precio="39.99">Agregar</button>
+      </div>
+  
+      <div class="catalog-card">
+        <img src="https://via.placeholder.com/300x200?text=Aspiradora+20off" alt="Aspiradora">
+        <h3>Aspiradora Compacta</h3>
+        <p>Descuento del 20% por tiempo limitado.</p>
+        <p class="precio"><del>$80.00</del> <strong>$64.00</strong></p>
+        <button class="btn-agregar" data-nombre="Aspiradora Compacta" data-precio="64.00">Agregar</button>
+      </div>
+  
+      <div class="catalog-card">
+        <img src="https://via.placeholder.com/300x200?text=Decoracion+2x1" alt="Decoración">
+        <h3>Decoración 2x1</h3>
+        <p>Lleva dos cojines decorativos y paga uno.</p>
+        <p class="precio"><strong>$25.00</strong></p>
+        <button class="btn-agregar" data-nombre="Decoración 2x1" data-precio="25.00">Agregar</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="servicios">
+    <h2>Servicios para tu Hogar</h2>
+    <input type="text" class="buscador-seccion" placeholder="Buscar en servicios...">
+  
+    <div class="catalogo">
+      <div class="catalog-card">
+        <img src="https://via.placeholder.com/300x200?text=Instalacion+Electro" alt="Instalación Electrodomésticos">
+        <h3>Instalación de Electrodomésticos</h3>
+        <p>Servicio profesional para colocar lavadoras, refrigeradoras y más.</p>
+        <p><strong>$50.00</strong></p>
+      </div>
+  
+      <div class="catalog-card">
+        <img src="https://via.placeholder.com/300x200?text=Mantenimiento+Cocina" alt="Mantenimiento Cocina">
+        <h3>Mantenimiento de Cocina</h3>
+        <p>Limpieza y calibración de estufas, hornos y campanas extractoras.</p>
+        <p><strong>$30.00</strong></p>
+      </div>
+  
+      <div class="catalog-card">
+        <img src="https://via.placeholder.com/300x200?text=Decorador+Interior" alt="Decorador de Interiores">
+        <h3>Decorador de Interiores</h3>
+        <p>Asesoría personalizada para renovar espacios con estilo.</p>
+        <p><strong>$70.00</strong></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="consejos">
+    <h2>Consejos para el Hogar</h2>
+    <input type="text" class="buscador-seccion" placeholder="Buscar consejos...">
+  
+    <div class="catalogo">
+      <div class="catalog-card">
+        <h3>Ahorro de Energía</h3>
+        <p>Desconecta los aparatos que no uses y utiliza focos LED para reducir la factura eléctrica.</p>
+      </div>
+  
+      <div class="catalog-card">
+        <h3>Decoración Económica</h3>
+        <p>Usa plantas naturales y luz cálida para dar un toque acogedor sin gastar demasiado.</p>
+      </div>
+  
+      <div class="catalog-card">
+        <h3>Organización de la Cocina</h3>
+        <p>Clasifica los utensilios por uso diario y semanal; así ahorrarás tiempo al cocinar.</p>
+      </div>
+  
+      <div class="catalog-card">
+        <h3>Mantenimiento del Refrigerador</h3>
+        <p>Limpia las bobinas traseras cada seis meses para mejorar la eficiencia energética.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <img src="" alt="WhatsApp">
+    <img src="" alt="Facebook">
+    <img src="" alt="Instagram">
+    <img src="" alt="Tiktok">
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
